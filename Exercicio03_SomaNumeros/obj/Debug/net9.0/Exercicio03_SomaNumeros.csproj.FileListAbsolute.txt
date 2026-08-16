@@ -1,0 +1,14 @@
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio03_SomaNumeros\bin\Debug\net9.0\Exercicio03_SomaNumeros.exe
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio03_SomaNumeros\bin\Debug\net9.0\Exercicio03_SomaNumeros.deps.json
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio03_SomaNumeros\bin\Debug\net9.0\Exercicio03_SomaNumeros.runtimeconfig.json
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio03_SomaNumeros\bin\Debug\net9.0\Exercicio03_SomaNumeros.dll
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio03_SomaNumeros\bin\Debug\net9.0\Exercicio03_SomaNumeros.pdb
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio03_SomaNumeros\obj\Debug\net9.0\Exercicio03_SomaNumeros.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio03_SomaNumeros\obj\Debug\net9.0\Exercicio03_SomaNumeros.AssemblyInfoInputs.cache
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio03_SomaNumeros\obj\Debug\net9.0\Exercicio03_SomaNumeros.AssemblyInfo.cs
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio03_SomaNumeros\obj\Debug\net9.0\Exercicio03_SomaNumeros.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio03_SomaNumeros\obj\Debug\net9.0\Exercicio03_SomaNumeros.dll
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio03_SomaNumeros\obj\Debug\net9.0\refint\Exercicio03_SomaNumeros.dll
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio03_SomaNumeros\obj\Debug\net9.0\Exercicio03_SomaNumeros.pdb
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio03_SomaNumeros\obj\Debug\net9.0\Exercicio03_SomaNumeros.genruntimeconfig.cache
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio03_SomaNumeros\obj\Debug\net9.0\ref\Exercicio03_SomaNumeros.dll

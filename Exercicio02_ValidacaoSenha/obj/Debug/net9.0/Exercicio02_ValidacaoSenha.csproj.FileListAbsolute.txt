@@ -1,0 +1,14 @@
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio02_ValidacaoSenha\bin\Debug\net9.0\Exercicio02_ValidacaoSenha.exe
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio02_ValidacaoSenha\bin\Debug\net9.0\Exercicio02_ValidacaoSenha.deps.json
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio02_ValidacaoSenha\bin\Debug\net9.0\Exercicio02_ValidacaoSenha.runtimeconfig.json
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio02_ValidacaoSenha\bin\Debug\net9.0\Exercicio02_ValidacaoSenha.dll
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio02_ValidacaoSenha\bin\Debug\net9.0\Exercicio02_ValidacaoSenha.pdb
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio02_ValidacaoSenha\obj\Debug\net9.0\Exercicio02_ValidacaoSenha.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio02_ValidacaoSenha\obj\Debug\net9.0\Exercicio02_ValidacaoSenha.AssemblyInfoInputs.cache
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio02_ValidacaoSenha\obj\Debug\net9.0\Exercicio02_ValidacaoSenha.AssemblyInfo.cs
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio02_ValidacaoSenha\obj\Debug\net9.0\Exercicio02_ValidacaoSenha.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio02_ValidacaoSenha\obj\Debug\net9.0\Exercicio02_ValidacaoSenha.dll
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio02_ValidacaoSenha\obj\Debug\net9.0\refint\Exercicio02_ValidacaoSenha.dll
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio02_ValidacaoSenha\obj\Debug\net9.0\Exercicio02_ValidacaoSenha.pdb
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio02_ValidacaoSenha\obj\Debug\net9.0\Exercicio02_ValidacaoSenha.genruntimeconfig.cache
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio02_ValidacaoSenha\obj\Debug\net9.0\ref\Exercicio02_ValidacaoSenha.dll

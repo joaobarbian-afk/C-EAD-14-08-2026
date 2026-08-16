@@ -1,0 +1,14 @@
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio07_SistemaLogin\bin\Debug\net9.0\Exercicio07_SistemaLogin.exe
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio07_SistemaLogin\bin\Debug\net9.0\Exercicio07_SistemaLogin.deps.json
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio07_SistemaLogin\bin\Debug\net9.0\Exercicio07_SistemaLogin.runtimeconfig.json
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio07_SistemaLogin\bin\Debug\net9.0\Exercicio07_SistemaLogin.dll
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio07_SistemaLogin\bin\Debug\net9.0\Exercicio07_SistemaLogin.pdb
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio07_SistemaLogin\obj\Debug\net9.0\Exercicio07_SistemaLogin.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio07_SistemaLogin\obj\Debug\net9.0\Exercicio07_SistemaLogin.AssemblyInfoInputs.cache
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio07_SistemaLogin\obj\Debug\net9.0\Exercicio07_SistemaLogin.AssemblyInfo.cs
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio07_SistemaLogin\obj\Debug\net9.0\Exercicio07_SistemaLogin.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio07_SistemaLogin\obj\Debug\net9.0\Exercicio07_SistemaLogin.dll
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio07_SistemaLogin\obj\Debug\net9.0\refint\Exercicio07_SistemaLogin.dll
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio07_SistemaLogin\obj\Debug\net9.0\Exercicio07_SistemaLogin.pdb
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio07_SistemaLogin\obj\Debug\net9.0\Exercicio07_SistemaLogin.genruntimeconfig.cache
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio07_SistemaLogin\obj\Debug\net9.0\ref\Exercicio07_SistemaLogin.dll

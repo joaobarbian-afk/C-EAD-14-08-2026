@@ -1,0 +1,14 @@
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio04_NumerosPares\bin\Debug\net9.0\Exercicio04_NumerosPares.exe
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio04_NumerosPares\bin\Debug\net9.0\Exercicio04_NumerosPares.deps.json
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio04_NumerosPares\bin\Debug\net9.0\Exercicio04_NumerosPares.runtimeconfig.json
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio04_NumerosPares\bin\Debug\net9.0\Exercicio04_NumerosPares.dll
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio04_NumerosPares\bin\Debug\net9.0\Exercicio04_NumerosPares.pdb
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio04_NumerosPares\obj\Debug\net9.0\Exercicio04_NumerosPares.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio04_NumerosPares\obj\Debug\net9.0\Exercicio04_NumerosPares.AssemblyInfoInputs.cache
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio04_NumerosPares\obj\Debug\net9.0\Exercicio04_NumerosPares.AssemblyInfo.cs
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio04_NumerosPares\obj\Debug\net9.0\Exercicio04_NumerosPares.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio04_NumerosPares\obj\Debug\net9.0\Exercicio04_NumerosPares.dll
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio04_NumerosPares\obj\Debug\net9.0\refint\Exercicio04_NumerosPares.dll
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio04_NumerosPares\obj\Debug\net9.0\Exercicio04_NumerosPares.pdb
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio04_NumerosPares\obj\Debug\net9.0\Exercicio04_NumerosPares.genruntimeconfig.cache
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio04_NumerosPares\obj\Debug\net9.0\ref\Exercicio04_NumerosPares.dll

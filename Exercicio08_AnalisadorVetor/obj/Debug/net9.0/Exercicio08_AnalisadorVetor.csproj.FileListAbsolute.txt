@@ -1,0 +1,14 @@
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio08_AnalisadorVetor\bin\Debug\net9.0\Exercicio08_AnalisadorVetor.exe
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio08_AnalisadorVetor\bin\Debug\net9.0\Exercicio08_AnalisadorVetor.deps.json
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio08_AnalisadorVetor\bin\Debug\net9.0\Exercicio08_AnalisadorVetor.runtimeconfig.json
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio08_AnalisadorVetor\bin\Debug\net9.0\Exercicio08_AnalisadorVetor.dll
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio08_AnalisadorVetor\bin\Debug\net9.0\Exercicio08_AnalisadorVetor.pdb
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio08_AnalisadorVetor\obj\Debug\net9.0\Exercicio08_AnalisadorVetor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio08_AnalisadorVetor\obj\Debug\net9.0\Exercicio08_AnalisadorVetor.AssemblyInfoInputs.cache
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio08_AnalisadorVetor\obj\Debug\net9.0\Exercicio08_AnalisadorVetor.AssemblyInfo.cs
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio08_AnalisadorVetor\obj\Debug\net9.0\Exercicio08_AnalisadorVetor.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio08_AnalisadorVetor\obj\Debug\net9.0\Exercicio08_AnalisadorVetor.dll
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio08_AnalisadorVetor\obj\Debug\net9.0\refint\Exercicio08_AnalisadorVetor.dll
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio08_AnalisadorVetor\obj\Debug\net9.0\Exercicio08_AnalisadorVetor.pdb
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio08_AnalisadorVetor\obj\Debug\net9.0\Exercicio08_AnalisadorVetor.genruntimeconfig.cache
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio08_AnalisadorVetor\obj\Debug\net9.0\ref\Exercicio08_AnalisadorVetor.dll

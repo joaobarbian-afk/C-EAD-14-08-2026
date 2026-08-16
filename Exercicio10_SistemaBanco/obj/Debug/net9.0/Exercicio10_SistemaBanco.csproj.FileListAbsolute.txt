@@ -1,0 +1,14 @@
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio10_SistemaBanco\bin\Debug\net9.0\Exercicio10_SistemaBanco.exe
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio10_SistemaBanco\bin\Debug\net9.0\Exercicio10_SistemaBanco.deps.json
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio10_SistemaBanco\bin\Debug\net9.0\Exercicio10_SistemaBanco.runtimeconfig.json
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio10_SistemaBanco\bin\Debug\net9.0\Exercicio10_SistemaBanco.dll
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio10_SistemaBanco\bin\Debug\net9.0\Exercicio10_SistemaBanco.pdb
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio10_SistemaBanco\obj\Debug\net9.0\Exercicio10_SistemaBanco.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio10_SistemaBanco\obj\Debug\net9.0\Exercicio10_SistemaBanco.AssemblyInfoInputs.cache
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio10_SistemaBanco\obj\Debug\net9.0\Exercicio10_SistemaBanco.AssemblyInfo.cs
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio10_SistemaBanco\obj\Debug\net9.0\Exercicio10_SistemaBanco.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio10_SistemaBanco\obj\Debug\net9.0\Exercicio10_SistemaBanco.dll
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio10_SistemaBanco\obj\Debug\net9.0\refint\Exercicio10_SistemaBanco.dll
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio10_SistemaBanco\obj\Debug\net9.0\Exercicio10_SistemaBanco.pdb
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio10_SistemaBanco\obj\Debug\net9.0\Exercicio10_SistemaBanco.genruntimeconfig.cache
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio10_SistemaBanco\obj\Debug\net9.0\ref\Exercicio10_SistemaBanco.dll

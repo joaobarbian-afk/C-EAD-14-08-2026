@@ -1,0 +1,14 @@
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio05_SistemaNotas\bin\Debug\net9.0\Exercicio05_SistemaNotas.exe
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio05_SistemaNotas\bin\Debug\net9.0\Exercicio05_SistemaNotas.deps.json
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio05_SistemaNotas\bin\Debug\net9.0\Exercicio05_SistemaNotas.runtimeconfig.json
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio05_SistemaNotas\bin\Debug\net9.0\Exercicio05_SistemaNotas.dll
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio05_SistemaNotas\bin\Debug\net9.0\Exercicio05_SistemaNotas.pdb
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio05_SistemaNotas\obj\Debug\net9.0\Exercicio05_SistemaNotas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio05_SistemaNotas\obj\Debug\net9.0\Exercicio05_SistemaNotas.AssemblyInfoInputs.cache
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio05_SistemaNotas\obj\Debug\net9.0\Exercicio05_SistemaNotas.AssemblyInfo.cs
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio05_SistemaNotas\obj\Debug\net9.0\Exercicio05_SistemaNotas.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio05_SistemaNotas\obj\Debug\net9.0\Exercicio05_SistemaNotas.dll
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio05_SistemaNotas\obj\Debug\net9.0\refint\Exercicio05_SistemaNotas.dll
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio05_SistemaNotas\obj\Debug\net9.0\Exercicio05_SistemaNotas.pdb
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio05_SistemaNotas\obj\Debug\net9.0\Exercicio05_SistemaNotas.genruntimeconfig.cache
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio05_SistemaNotas\obj\Debug\net9.0\ref\Exercicio05_SistemaNotas.dll

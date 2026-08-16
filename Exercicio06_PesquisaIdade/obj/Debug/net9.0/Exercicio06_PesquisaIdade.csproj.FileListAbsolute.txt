@@ -1,0 +1,14 @@
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio06_PesquisaIdade\bin\Debug\net9.0\Exercicio06_PesquisaIdade.exe
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio06_PesquisaIdade\bin\Debug\net9.0\Exercicio06_PesquisaIdade.deps.json
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio06_PesquisaIdade\bin\Debug\net9.0\Exercicio06_PesquisaIdade.runtimeconfig.json
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio06_PesquisaIdade\bin\Debug\net9.0\Exercicio06_PesquisaIdade.dll
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio06_PesquisaIdade\bin\Debug\net9.0\Exercicio06_PesquisaIdade.pdb
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio06_PesquisaIdade\obj\Debug\net9.0\Exercicio06_PesquisaIdade.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio06_PesquisaIdade\obj\Debug\net9.0\Exercicio06_PesquisaIdade.AssemblyInfoInputs.cache
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio06_PesquisaIdade\obj\Debug\net9.0\Exercicio06_PesquisaIdade.AssemblyInfo.cs
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio06_PesquisaIdade\obj\Debug\net9.0\Exercicio06_PesquisaIdade.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio06_PesquisaIdade\obj\Debug\net9.0\Exercicio06_PesquisaIdade.dll
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio06_PesquisaIdade\obj\Debug\net9.0\refint\Exercicio06_PesquisaIdade.dll
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio06_PesquisaIdade\obj\Debug\net9.0\Exercicio06_PesquisaIdade.pdb
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio06_PesquisaIdade\obj\Debug\net9.0\Exercicio06_PesquisaIdade.genruntimeconfig.cache
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio06_PesquisaIdade\obj\Debug\net9.0\ref\Exercicio06_PesquisaIdade.dll

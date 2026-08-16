@@ -1,0 +1,14 @@
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio09_CadastroAlunos\bin\Debug\net9.0\Exercicio09_CadastroAlunos.exe
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio09_CadastroAlunos\bin\Debug\net9.0\Exercicio09_CadastroAlunos.deps.json
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio09_CadastroAlunos\bin\Debug\net9.0\Exercicio09_CadastroAlunos.runtimeconfig.json
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio09_CadastroAlunos\bin\Debug\net9.0\Exercicio09_CadastroAlunos.dll
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio09_CadastroAlunos\bin\Debug\net9.0\Exercicio09_CadastroAlunos.pdb
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio09_CadastroAlunos\obj\Debug\net9.0\Exercicio09_CadastroAlunos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio09_CadastroAlunos\obj\Debug\net9.0\Exercicio09_CadastroAlunos.AssemblyInfoInputs.cache
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio09_CadastroAlunos\obj\Debug\net9.0\Exercicio09_CadastroAlunos.AssemblyInfo.cs
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio09_CadastroAlunos\obj\Debug\net9.0\Exercicio09_CadastroAlunos.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio09_CadastroAlunos\obj\Debug\net9.0\Exercicio09_CadastroAlunos.dll
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio09_CadastroAlunos\obj\Debug\net9.0\refint\Exercicio09_CadastroAlunos.dll
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio09_CadastroAlunos\obj\Debug\net9.0\Exercicio09_CadastroAlunos.pdb
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio09_CadastroAlunos\obj\Debug\net9.0\Exercicio09_CadastroAlunos.genruntimeconfig.cache
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio09_CadastroAlunos\obj\Debug\net9.0\ref\Exercicio09_CadastroAlunos.dll

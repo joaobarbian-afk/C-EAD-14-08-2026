@@ -1,0 +1,14 @@
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio01_ConversorTemperatura\bin\Debug\net9.0\Exercicio01_ConversorTemperatura.exe
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio01_ConversorTemperatura\bin\Debug\net9.0\Exercicio01_ConversorTemperatura.deps.json
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio01_ConversorTemperatura\bin\Debug\net9.0\Exercicio01_ConversorTemperatura.runtimeconfig.json
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio01_ConversorTemperatura\bin\Debug\net9.0\Exercicio01_ConversorTemperatura.dll
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio01_ConversorTemperatura\bin\Debug\net9.0\Exercicio01_ConversorTemperatura.pdb
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio01_ConversorTemperatura\obj\Debug\net9.0\Exercicio01_ConversorTemperatura.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio01_ConversorTemperatura\obj\Debug\net9.0\Exercicio01_ConversorTemperatura.AssemblyInfoInputs.cache
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio01_ConversorTemperatura\obj\Debug\net9.0\Exercicio01_ConversorTemperatura.AssemblyInfo.cs
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio01_ConversorTemperatura\obj\Debug\net9.0\Exercicio01_ConversorTemperatura.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio01_ConversorTemperatura\obj\Debug\net9.0\Exercicio01_ConversorTemperatura.dll
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio01_ConversorTemperatura\obj\Debug\net9.0\refint\Exercicio01_ConversorTemperatura.dll
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio01_ConversorTemperatura\obj\Debug\net9.0\Exercicio01_ConversorTemperatura.pdb
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio01_ConversorTemperatura\obj\Debug\net9.0\Exercicio01_ConversorTemperatura.genruntimeconfig.cache
+C:\Users\Usuario\OneDrive\Documentos\EAD DIA 16.08.2026\ExerciciosEAD\Exercicio01_ConversorTemperatura\obj\Debug\net9.0\ref\Exercicio01_ConversorTemperatura.dll
